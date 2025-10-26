@@ -1,0 +1,76 @@
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\appsettings.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\basic-task-manager\package-lock.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\basic-task-manager\package.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\basic-task-manager\public\manifest.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\basic-task-manager\tsconfig.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\package-lock.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\package.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\TaskManager.staticwebassets.endpoints.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\TaskManager.exe
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\TaskManager.deps.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\TaskManager.runtimeconfig.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\TaskManager.dll
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\TaskManager.pdb
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\laksh\Downloads\Appsion\TaskManager\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.csproj.AssemblyReference.cache
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.AssemblyInfoInputs.cache
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.AssemblyInfo.cs
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.csproj.CoreCompileInputs.cache
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\scopedcss\bundle\TaskManager.styles.css
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskMana.F3FB485A.Up2Date
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.dll
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\refint\TaskManager.dll
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.pdb
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\TaskManager.genruntimeconfig.cache
+C:\Users\laksh\Downloads\Appsion\TaskManager\obj\Debug\net9.0\ref\TaskManager.dll
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\appsettings.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\basic-task-manager\package-lock.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\basic-task-manager\package.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\basic-task-manager\public\manifest.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\basic-task-manager\tsconfig.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\package-lock.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\package.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\TaskManager.staticwebassets.endpoints.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\TaskManager.exe
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\TaskManager.deps.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\TaskManager.runtimeconfig.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\TaskManager.dll
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\TaskManager.pdb
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.csproj.AssemblyReference.cache
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.AssemblyInfoInputs.cache
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.AssemblyInfo.cs
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.csproj.CoreCompileInputs.cache
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\scopedcss\bundle\TaskManager.styles.css
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskMana.F3FB485A.Up2Date
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.dll
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\refint\TaskManager.dll
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.pdb
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\TaskManager.genruntimeconfig.cache
+C:\Users\laksh\Downloads\Appsion\Ques 1\TaskManager\obj\Debug\net9.0\ref\TaskManager.dll
